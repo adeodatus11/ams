@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AMS – Activity Management System
 
-## Getting Started
+Kompleksowy system do zarządzania projektami, zadaniami, kontaktami i dziennikiem aktywności. Zbudowany z myślą o użytkownikach potrzebujących pełnej kontroli nad swoimi działaniami w nowoczesnym, ciemnym interfejsie.
 
-First, run the development server:
+## Główne Funkcje
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Dashboard**: Podsumowanie KPI, zadania po terminie, aktywne projekty.
+- **Obszary działalności**: Kategoryzacja projektów (np. WIN4SMEs, COVE, Szkoła).
+- **Projekty i Zadania**: Zarządzanie terminami, priorytetami i postępem.
+- **Log Działań**: Historia decyzji, spotkań i ustaleń.
+- **CRM (Kontakty)**: Zarządzanie osobami powiązanymi z zadaniami.
+- **Dokumentacja**: Przechowywanie linków i ścieżek do ważnych plików.
+- **Raporty**: Wizualizacja postępów i statystyki.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technologie
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: [Next.js 15+](https://nextjs.org/) (App Router, TypeScript)
+- **Baza Danych**: SQLite + [Prisma 7](https://www.prisma.io/) (z wykorzystaniem Driver Adapters)
+- **Stylizacja**: Tailwind CSS + Custom Design System (Vanilla CSS)
+- **Ikony**: Lucide React / Radix UI Primitives
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Instalacja i uruchomienie
 
-## Learn More
+1. Sklonuj repozytorium:
+   ```bash
+   git clone <url-repozytorium>
+   cd ams
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. Zainstaluj zależności:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Skonfiguruj bazę danych:
+   ```bash
+   npx prisma generate
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. Uruchom serwer deweloperski:
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+Aplikacja będzie dostępna pod adresem `http://localhost:3000`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## GitHub i Mobile
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projekt został dostosowany do publikacji na GitHub oraz do wygodnej pracy na urządzeniach mobilnych (smartfonach).
